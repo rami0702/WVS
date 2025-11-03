@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Vulnerability Scanner</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-search"></i> Web Vulnerability Scanner</h1>
+            <p>Scan websites for common vulnerabilities like XSS, SQL Injection, and more. All scanning happens locally in your browser.</p>
+        </header>
+
+        <main>
+            <section class="scanner-section">
+                <h2>Website Scan</h2>
+                <div class="scanner-form">
+                    <input type="url" id="scanUrl" placeholder="https://example.com" required>
+                    <button id="scanBtn" class="btn primary">
+                        <i class="fas fa-search"></i> Scan Website
+                    </button>
+                </div>
+
+                <div class="results-section">
+                    <h3>Scan Results</h3>
+                    <div id="results" class="results">
+                        <p class="no-results">No scan performed yet. Enter a URL and click "Scan Website".</p>
+                    </div>
+                </div>
+
+                <div class="note">
+                    <i class="fas fa-exclamation-triangle"></i>
+                    <p>This is a basic scan only, not a substitute for professional security testing.</p>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>100% Secure - No data leaves your browser</p>
+            <p>Developed by RAM Security</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
